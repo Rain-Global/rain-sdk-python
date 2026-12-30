@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.3](https://github.com/Rain-Global/rain-sdk-python/compare/v0.5.2...v0.5.3) (2026-12-30)
+
+
+### Chores
+
+* align publish script and CONTRIBUTING with stlc output ([05fcc4b](https://github.com/Rain-Global/rain-sdk-python/commit/05fcc4b581539433e5f9dac32c932bfaad44ad93))
+* align publish script and CONTRIBUTING with stlc output ([2bc9756](https://github.com/Rain-Global/rain-sdk-python/commit/2bc975691579832949e7cc21628ad0b9591ff6bb))
+
 ## 0.5.2 (2026-09-17)
 
 Full Changelog: [v0.5.1...v0.5.2](https://github.com/SignifyHQ/rain-sdk-python/compare/v0.5.1...v0.5.2)
